@@ -1,0 +1,31 @@
+:root{--fg:#fff}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  color:var(--fg);
+  transition: background 1s ease-in-out !important;
+  background: linear-gradient(135deg,#0f172a,#0b1220);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  transition-duration: 0.3s
+}
+
+.app{
+  width:100%; max-width:800px; padding:20px; border-radius:12px;
+  background: rgba(255,255,255,0.03); backdrop-filter: blur(6px);
+}
+h1{margin:0 0 18px 0; text-align:center}
+.controls{display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap}
+.moods{display:flex; gap:8px; flex-wrap:wrap}
+.mood-btn{border:none;padding:10px 14px;border-radius:10px;background:rgb(0, 0, 0);color:var(--fg);cursor:pointer;font-weight:600}
+.extras{display:flex;gap:10px;align-items:center}
+.display{margin-top:18px;padding:18px;border-radius:10px;background:rgba(0,0,0,0.12);text-align:center;min-height:96px}
+#quote{font-size:1.1rem;margin:0 0 8px 0}
+.server-setup{margin-top:16px}
+.server-setup input{width:100%;padding:8px;border-radius:8px;border:1px solid rgb(0, 0, 0);background:transparent;color:black}
+footer{margin-top:14px;text-align:center;opacity:0.8;font-size:0.85rem}
+@media (max-width:520px){.app{padding:14px}}

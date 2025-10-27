@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Dynamic Mood Gradient Generator — optional GPT</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="app">
+    <h1>Dynamic Mood Gradient Generator</h1>
+
+    <div class="controls">
+      <div class="moods" role="list">
+        <button class="mood-btn" data-mood="Happy">😊 Happy</button>
+        <button class="mood-btn" data-mood="Calm">😌 Calm</button>
+        <button class="mood-btn" data-mood="Sad">😔 Sad</button>
+        <button class="mood-btn" data-mood="Energetic">⚡ Energetic</button>
+      </div>
+      
+      <div class="extras">
+        <button id="randomBtn">🎲 Random Mood</button>
+
+        <label class="gpt-toggle">
+          <input type="checkbox" id="gptToggle" />
+          Use GPT (server)
+        </label>
+      </div>
+    </div>
+
+    <section class="display">
+      <p id="quote">Select a mood — background will change ✨</p>
+      <small id="status">GPT: <span id="gptStatus">off</span> • Server: <span id="serverStatus">unknown</span></small>
+    </section>
+<div class="ai-generator">
+  <input id="userMoodInput" placeholder="Type your mood (e.g. dreamy ocean, sunset vibes)" />
+  <button id="generateAiBtn">Generate Gradient 🎨</button>
+</div>
+
+    <section class="server-setup">
+      <h3>Optional: Server URL (leave blank to use only local quotes)</h3>
+      <input id="serverUrl" placeholder="https://your-server.com (or leave empty)" />
+      <small>Note: server should expose POST /generate-quote that accepts { mood }</small>
+    </section>
+
+    <footer>
+  <small>© 2025 Naman Sachdeva — Made with HTML/CSS/JS, works offline.</small>
+</footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
